@@ -7,7 +7,10 @@ Welcome to the rails_enpit wiki!
 1. author
 1. isbn
 1. status
-1. ?
+1. summary
+1. published
+1. modified
+
 
 ## 機能
 
