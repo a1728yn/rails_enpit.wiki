@@ -3,13 +3,13 @@ Welcome to the rails_enpit wiki!
 ## テーブル設計
 
 * books
-1. title　　(string型)
-1. author　(string型)
-1. isbn    (string型)
-1. status  (string型, Lendable <=> on_loan )
+1. title (string型)
+1. author (string型)
+1. isbn (string型)
+1. status (string型, Lendable <=> on_loan )
 1. summary (string型, 最大200文字)
-1. published  (datetime型, yyyy/MM/dd)
-1. modified  (datetime型, yyyy/MM/dd)
+1. published (datetime型, yyyy/MM/dd)
+1. modified (datetime型, yyyy/MM/dd)
 
 
 ## 機能
